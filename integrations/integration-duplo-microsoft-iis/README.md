@@ -7,7 +7,7 @@ Grafana dashboards, alert rules, and Loki recording rules for monitoring Microso
 | File | Description |
 |------|-------------|
 | `provisioning/folder-microsoft-iis.yaml` | Grafana folder definition |
-| `provisioning/rules-microsoft-iis.yaml` | Prometheus alert rules (IIS metrics) |
+| `provisioning_mimir_ruler/rules-microsoft-iis.yaml` | Mimir alert rules (IIS metrics), loaded with `mimirtool rules load` |
 | `provisioning/dashboard-duplo-microsoft-iis-overview.yaml` | Main overview dashboard (includes Apdex section) |
 | `provisioning/dashboard-duplo-microsoft-iis-applications.yaml` | Per-application worker/thread dashboard |
 
