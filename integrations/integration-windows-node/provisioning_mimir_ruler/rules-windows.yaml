@@ -1,9 +1,6 @@
-apiVersion: grizzly.grafana.com/v1alpha1
-kind: PrometheusRuleGroup
-metadata:
-    name: windows-node-rules
-    namespace: integration-windows-node
-spec:
+namespace: integration-windows-node
+groups:
+  - name: windows-node-rules
     rules:
       - record: asserts:resource:usage
         expr: 1 - (avg without (mode,core) (rate(windows_cpu_time_total{job=~"integrations/windows_exporter", asserts_env!="", mode="idle"}[5m])))
